@@ -1,7 +1,5 @@
-# nand-endurance-tester 
-Micron NAND gate
+# STM32F411CEUx Configurations
 
------
 
 Links
 
